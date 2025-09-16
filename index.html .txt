@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>မင်းသံလွင် အထွေထွေရောဂါကုဆေးခန်း</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap');
+        body {
+            font-family: 'Padauk', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+        }
+        .bg-custom-blue {
+            background-color: #2a688a;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <div class="container mx-auto bg-white rounded-xl shadow-lg overflow-hidden my-8">
+
+        <!-- Header Section -->
+        <header class="bg-custom-blue text-white p-6 text-center sm:p-8 rounded-t-xl">
+            <h1 class="text-3xl sm:text-4xl font-bold">မင်းသံလွင် အထွေထွေရောဂါကုဆေးခန်း</h1>
+            <p class="mt-2 text-md sm:text-lg opacity-90">ပြည်သူလူထု ကျန်းမာရေးအတွက် အစဉ်အမြဲ ကူညီစောင့်ရှောက်နေပါသည်</p>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="p-6 sm:p-8 border-b border-gray-200">
+            <h2 class="text-2xl sm:text-3xl font-bold text-custom-blue mb-4 text-center">ကျွန်ုပ်တို့အကြောင်း</h2>
+            <p class="text-gray-700 text-base sm:text-lg leading-relaxed text-justify">
+                မင်းသံလွင် အထွေထွေရောဂါကုဆေးခန်းသည် မော်လမြိုင်မြို့၊ ဇေယျာမြိုင်ရပ်ကွက်တွင် တည်ရှိပြီး၊ အတွေ့အကြုံရှိ ဆရာဝန်များနှင့် နောက်ဆုံးပေါ် ဆေးကိရိယာများဖြင့် ပြည်သူလူထု၏ ကျန်းမာရေးစောင့်ရှောက်မှုများကို အကောင်းဆုံးဝန်ဆောင်မှု ပေးလျက်ရှိပါသည်။ ဆေးခန်းမှ တာဝန်ယူကုသပေးနေသူမှာ **ဒေါက်တာ အောင်မြတ်ထူး MBBS (Mgy)** ဖြစ်ပါသည်။
+            </p>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="p-6 sm:p-8 border-b border-gray-200">
+            <h2 class="text-2xl sm:text-3xl font-bold text-custom-blue mb-6 text-center">ဝန်ဆောင်မှုများ</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2 text-custom-blue">အထွေထွေရောဂါကုသမှု</h3>
+                    <p class="text-gray-600">တုပ်ကွေး၊ ချောင်းဆိုး၊ နှာစေး၊ ကိုယ်ပူခြင်း အပါအဝင် အထွေထွေရောဂါများကို စမ်းသပ်ကုသပေးပါသည်။</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2 text-custom-blue">အရေပြားရောဂါနှင့် ဝဲ</h3>
+                    <p class="text-gray-600">ဝဲ၊ မှို၊ ညှင်းနှင့် အရေပြားပေါ်ရှိ အဖုအပိမ့်များအားလုံးကို စနစ်တကျ ကုသပေးပါသည်။</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2 text-custom-blue">သားဖွားနှင့် မီးယပ်</h3>
+                    <p class="text-gray-600">ကိုယ်ဝန်ဆောင်မိခင်များအတွက် လိုအပ်သော ကျန်းမာရေးစောင့်ရှောက်မှုများ၊ ကိုယ်ဝန်အပ်ခြင်းနှင့် မီးယပ်ရောဂါများကို ကုသပေးပါသည်။</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold mb-2 text-custom-blue">ဆေးစစ်ခြင်းနှင့် ဓာတ်ခွဲခန်း</h3>
+                    <p class="text-gray-600">သွေးတွင်းသကြားဓာတ်၊ သွေးပေါင်ချိန်၊ အဆီဓာတ်နှင့် အခြားလိုအပ်သည့် ဆေးစစ်မှုများကို တိကျမှန်ကန်စွာ ဆောင်ရွက်ပေးပါသည်။</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="p-6 sm:p-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-custom-blue mb-4 text-center">ဆက်သွယ်ရန်</h2>
+            <div class="text-center text-gray-700 space-y-2">
+                <p><strong>လိပ်စာ:</strong> အမှတ်(၁၁၀)၊ မဟော်ဂနီလမ်း၊ ဇေယျာမြိုင်ရပ်၊ မော်လမြိုင်။</p>
+                <p><strong>ဖုန်းနံပါတ်:</strong> 09752974462</p>
+                <p><strong>ဖွင့်ချိန်:</strong> ညနေ ၃:၃၀ နာရီ မှ ည ၇:၃၀ နာရီ ထိ **(တနင်္လာနေ့ မှ စေနေနေ့ထိ နေ့တိုင်း)**</p>
+                <p><strong>ပိတ်ရက်:</strong> တနင်္ဂနွေနေ့တိုင်း ဆေးခန်းပိတ်ပါသည်။</p>
+            </div>
+            <div class="mt-6 flex justify-center">
+                 
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="bg-gray-200 text-gray-600 p-4 text-center mt-4 text-sm">
+            &copy; 2024 မင်းသံလွင် အထွေထွေရောဂါကုဆေးခန်း။ အခွင့်အရေးများအားလုံးကို ထိန်းသိမ်းထားပါသည်။
+        </footer>
+    </div>
+</body>
+</html>
+
